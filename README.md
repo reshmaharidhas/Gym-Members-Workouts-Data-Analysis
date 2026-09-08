@@ -1,1 +1,36 @@
-# Gym-Members-Workouts-Data-Analysis
+# Gym Members Workouts Data Analysis
+<p align="center">
+  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Freshmaharidhas%2FGym-Members-Workouts-Data-Analysis"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Freshmaharidhas%2FGym-Members-Workouts-Data-Analysis&labelColor=%23000000&countColor=%2300ff00&style=plastic&labelStyle=none" /></a>
+  <img alt="GitHub top language" src="https://img.shields.io/github/languages/top/reshmaharidhas/Gym-Members-Workouts-Data-Analysis?labelColor=%23000000">
+  <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/reshmaharidhas/Gym-Members-Workouts-Data-Analysis">
+  <img alt="GitHub Created At" src="https://img.shields.io/github/created-at/reshmaharidhas/Gym-Members-Workouts-Data-Analysis?labelColor=%23000000">
+  <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/Gym-Members-Workouts-Data-Analysis?labelColor=%23000000">
+</p>
+
+## 📓Kaggle Notebook
+https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
+
+## 💻Analysis Workflow
+- Exploratory Data Analysis
+- Data cleaning
+- Exporting cleaned dataset
+- Data visualization
+- Key insights
+
+## 💻Tech Stack
+- Python
+- Pandas
+- Numpy
+- Matplotlib
+- Seaborn
+- Plotly
+
+## 📊Visualizations
+
+## 🗂️Dataset
+- Source: Kaggle
+- Dataset url: https://www.kaggle.com/datasets/valakhorasani/gym-members-exercise-dataset
+- Size: 973 rows
+
+## 💻License
+MIT
