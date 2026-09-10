@@ -26,6 +26,10 @@ https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
 - Plotly
 
 ## 📊Visualizations
+![](plots/comparison_of_distribution_of_weight_and_height_of_gym_members.png)
+![](plots/correlation_heatmap.png)
+![](plots/number_of_workout_types_by_gym_members.png)
+![](plots/average_workout_frequency_per_week_by_workout_type_and_gender.png)
 
 ## 🗂️Dataset
 - Source: Kaggle
