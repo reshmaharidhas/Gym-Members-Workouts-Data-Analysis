@@ -16,7 +16,6 @@
 ### 💻Interactive dashboard
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/views/GymMembersWorkoutAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-## Tableau Dashboard Overview
 ### 📌KPI
 - Total members
 - Average calories burned
