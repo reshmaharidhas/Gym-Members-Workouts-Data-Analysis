@@ -7,6 +7,11 @@
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/Gym-Members-Workouts-Data-Analysis?labelColor=%23000000">
 </p>
 
+## Tableau Dashboard
+Screenshot
+![](dashboard/gym_members_workouts_dashboard_preview.png)
+
+
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
 
