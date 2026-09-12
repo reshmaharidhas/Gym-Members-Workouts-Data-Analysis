@@ -7,9 +7,12 @@
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/Gym-Members-Workouts-Data-Analysis?labelColor=%23000000">
 </p>
 
-## Tableau Dashboard
+## 🖼️Tableau Dashboard
 Screenshot
 ![](dashboard/gym_members_workouts_dashboard_preview.png)
+
+### 💻Interactive dashboard
+View the interactive dashboard on [Tableau Public](https://public.tableau.com/views/GymMembersWorkoutAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Tableau Dashboard Overview
 ### 📌KPI
@@ -19,7 +22,7 @@ Screenshot
 - Average Fat percentage
 - Maximum heart rate
 - Average water intake
-### Interactive filters
+### 🖱️Interactive filters
 - Workout type
 - Gender
 - Age group
