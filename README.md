@@ -24,8 +24,10 @@ https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
 - Matplotlib
 - Seaborn
 - Plotly
+- Tableau
 
 ## 📊Visualizations
+### Kaggle Notebook visualizations
 ![](plots/comparison_of_distribution_of_weight_and_height_of_gym_members.png)
 ![](plots/correlation_heatmap.png)
 ![](plots/number_of_workout_types_by_gym_members.png)
