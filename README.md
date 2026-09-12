@@ -11,6 +11,20 @@
 Screenshot
 ![](dashboard/gym_members_workouts_dashboard_preview.png)
 
+## Tableau Dashboard Overview
+### 📌KPI
+- Total members
+- Average calories burned
+- Average session
+- Average Fat percentage
+- Maximum heart rate
+- Average water intake
+### Interactive filters
+- Workout type
+- Gender
+- Age group
+- BMI category
+- Experience tier
 
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
