@@ -8,8 +8,10 @@
 </p>
 
 ## 🖼️Tableau Dashboard
-Screenshot
 ![](dashboard/gym_members_workouts_dashboard_preview.png)
+
+### 💻Dashboard preview
+<img width="1920" height="1080" alt="gif" src="https://github.com/user-attachments/assets/e12a0266-ac87-474b-83e9-89f7f79ba848" />
 
 ### 💻Interactive dashboard
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/views/GymMembersWorkoutAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
