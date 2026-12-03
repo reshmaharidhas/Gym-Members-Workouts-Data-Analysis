@@ -39,6 +39,7 @@ https://www.kaggle.com/code/reshmaharidhas/gym-members-workouts-data-analysis
 - Exporting cleaned dataset
 - Data visualization
 - Key insights
+- Dashboard
 
 ## 💻Tech Stack
 - Python
